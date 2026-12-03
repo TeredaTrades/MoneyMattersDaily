@@ -3,7 +3,7 @@ title: "Why Tech Stocks and Crypto Are Falling Together"
 description: "US tech stocks had their worst day since April 2025 on November 5, and bitcoin slid to its lowest level since August. Here is what is behind it, what is confirmed, and what it means for your own money."
 pubDate: 2026-11-10
 targetKeyword: "why tech stocks and crypto are falling together"
-updatedDate: 2026-11-25
+updatedDate: 2026-12-04
 pillar: "news-trends"
 draft: false
 pinApproved: true
@@ -15,6 +15,10 @@ tableRows: [{"label": "Nasdaq, Nov 5", "value": "-5.5%"}, {"label": "Bitcoin", "
 Tech stocks and crypto have both slid in the past week, and the stock move was bigger than "slight." On Thursday, November 5, 2026, the Nasdaq Composite closed about 5.5% lower, its worst day since April 2025, according to Fox Business. Bitcoin fell to a seven-week low the same day, and slipped again over the weekend to about $73,800, its lowest level since August, according to CoinDesk. By Monday, stocks were bouncing while crypto was still choppy.
 
 This post was written as a snapshot **on the afternoon of Monday, November 9, 2026 (UTC)** and updated on **November 13** with the update directly below. The sections after it are the original snapshot. It explains what is behind the moves, who is saying what, and what is still unclear. It makes no predictions about prices and recommends no stocks or coins.
+
+## Update, December 4: bitcoin falls to its lowest since 2024
+
+Bitcoin fell as much as 14% on December 3 and touched about $50,900, its lowest since August 2024, while the S&P 500 was roughly flat and the Nasdaq up about 0.4% around midday Eastern (Motley Fool). Reports blame a US government warning about cryptography and quantum computing, expectations of a Federal Reserve rate rise on December 9, fund outflows and forced selling. That is a day when crypto fell and stocks did not, so the tight link described below loosened for now. Details, with sources, are in [why is bitcoin crashing](/blog/why-is-bitcoin-crashing-quantum-fears-fed-hike-bets-and-what-to-do/).
 
 ## Update, November 25: bitcoin breaks its summer low
 

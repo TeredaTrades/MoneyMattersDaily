@@ -12,6 +12,42 @@ pin image from public/pins/ attached), then reply to your own post with
 just the link. The pin images already have the site domain printed on
 them, so the image itself carries attribution even before the reply.
 
+## how-bank-failures-affect-your-deposits-what-deposit-insurance-covers
+
+**Post (attach the matching pin image from public/pins/):**
+```
+How Bank Failures Affect Your Deposits: What Deposit Insurance Covers — In the US, FDIC insurance protects deposits up to $250,000 per depositor, per ownership category, per bank. Here is what it covers, what it doesn't, and how to check whether your money is protected.
+```
+
+**First reply (post right after, replying to your own post — no image needed):**
+```
+https://moneymattersdaily.money/blog/how-bank-failures-affect-your-deposits-what-deposit-insurance-covers/
+```
+
+## dollar-cost-averaging-explained-does-investing-a-fixed-amount-regularly-work
+
+**Post (attach the matching pin image from public/pins/):**
+```
+Dollar-Cost Averaging Explained: Does Investing Regularly Work? — Dollar-cost averaging means investing a fixed amount on a schedule. Here is how it works, what Vanguard's research found when it compared it with investing a lump sum at once, and when it still makes sense.
+```
+
+**First reply (post right after, replying to your own post — no image needed):**
+```
+https://moneymattersdaily.money/blog/dollar-cost-averaging-explained-does-investing-a-fixed-amount-regularly-work/
+```
+
+## why-is-bitcoin-crashing-quantum-fears-fed-hike-bets-and-what-to-do
+
+**Post (attach the matching pin image from public/pins/):**
+```
+Why is bitcoin crashing? It fell as much as 14% on Dec 3 to about $50,900, the lowest since Aug 2024. What's confirmed, what was blamed (a US quantum-cryptography warning, Fed hike bets, fund outflows) and what's just opinion. No predictions, no trade calls.
+```
+
+**First reply (post right after, replying to your own post — no image needed):**
+```
+https://moneymattersdaily.money/blog/why-is-bitcoin-crashing-quantum-fears-fed-hike-bets-and-what-to-do/
+```
+
 ## how-bonds-work-and-why-their-prices-move-with-interest-rates
 
 **Post (attach the matching pin image from public/pins/):**

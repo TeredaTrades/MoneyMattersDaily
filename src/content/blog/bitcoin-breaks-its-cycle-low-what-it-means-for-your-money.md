@@ -2,6 +2,7 @@
 title: "Bitcoin Breaks Its Cycle Low: What It Means for Your Money"
 description: "Bitcoin fell below the level many treated as the low of this downturn, touching about $55,000 on November 21. Here is what is confirmed, what the four-year cycle theory does and does not say, and what a 50%+ drawdown means for your own money."
 pubDate: 2026-11-27
+updatedDate: 2026-12-04
 targetKeyword: "bitcoin breaks cycle low what it means for your money"
 pillar: "news-trends"
 draft: false
@@ -12,6 +13,8 @@ tableRows: [{"label": "Low, Nov 21", "value": "~$55,000"}, {"label": "Record, Oc
 ---
 
 Bitcoin fell below the price that many commentators had treated as the bottom of this downturn. On Saturday, November 21, 2026, it touched about $55,000, its lowest level since September 2024. It then bounced and slipped again. This post explains what happened, what the "four-year cycle" argument is, and what a fall of this size means if you own bitcoin or are thinking about it. It makes no price predictions and recommends no trades.
+
+**Update, December 4:** bitcoin has since fallen below this low, touching about $50,900 on December 3. See [why is bitcoin crashing](/blog/why-is-bitcoin-crashing-quantum-fears-fed-hike-bets-and-what-to-do/). The text below is unchanged and still describes November 25.
 
 It is a snapshot **as of Wednesday, November 25, 2026 (UTC)**. Prices move around the clock, so by the time you read this the numbers will have changed.
 

@@ -472,7 +472,7 @@
   {
     "keyword": "dollar-cost averaging explained: does investing a fixed amount regularly work",
     "pillar": "investing-basics",
-    "status": "pending"
+    "status": "published"
   },
   {
     "keyword": "how credit card interest works: APR, grace periods, and how to avoid paying it",
@@ -492,7 +492,7 @@
   {
     "keyword": "how bank failures affect your deposits: what deposit insurance covers",
     "pillar": "news-trends",
-    "status": "pending"
+    "status": "published"
   },
   {
     "keyword": "how to cut grocery costs without extreme couponing",
@@ -628,5 +628,140 @@
     "keyword": "bitcoin breaks cycle low what it means for your money",
     "pillar": "news-trends",
     "status": "published"
+  },
+  {
+    "keyword": "why is bitcoin crashing quantum fears fed hike bets and what to do",
+    "pillar": "news-trends",
+    "status": "published"
+  },
+  {
+    "keyword": "what the quantum computing warning means for your crypto and your online accounts",
+    "pillar": "news-trends",
+    "status": "pending"
+  },
+  {
+    "keyword": "how to read a jobs report and why markets react to it",
+    "pillar": "news-trends",
+    "status": "pending"
+  },
+  {
+    "keyword": "what happens to your money when the Fed raises interest rates: savings, loans and mortgages",
+    "pillar": "news-trends",
+    "status": "pending"
+  },
+  {
+    "keyword": "how to protect yourself from crypto scams during a market crash",
+    "pillar": "investing-basics",
+    "status": "pending"
+  },
+  {
+    "keyword": "what is a stablecoin depeg and how to check whether your stablecoin is safe",
+    "pillar": "investing-basics",
+    "status": "pending"
+  },
+  {
+    "keyword": "how to rebalance your portfolio: when and how often",
+    "pillar": "investing-basics",
+    "status": "pending"
+  },
+  {
+    "keyword": "how to build a simple three-fund portfolio",
+    "pillar": "investing-basics",
+    "status": "pending"
+  },
+  {
+    "keyword": "what is a bear market and how long do they last",
+    "pillar": "investing-basics",
+    "status": "pending"
+  },
+  {
+    "keyword": "how to track your net worth in 15 minutes a month",
+    "pillar": "budgeting",
+    "status": "pending"
+  },
+  {
+    "keyword": "how to cut your monthly bills: a step-by-step audit",
+    "pillar": "budgeting",
+    "status": "pending"
+  },
+  {
+    "keyword": "how to build a no-spend month challenge",
+    "pillar": "budgeting",
+    "status": "pending"
+  },
+  {
+    "keyword": "how much cash should you hold in a volatile market",
+    "pillar": "saving",
+    "status": "pending"
+  },
+  {
+    "keyword": "how to choose between paying off debt and investing",
+    "pillar": "saving",
+    "status": "pending"
+  },
+  {
+    "keyword": "how credit card rewards work and when they are worth it",
+    "pillar": "credit",
+    "status": "pending"
+  },
+  {
+    "keyword": "what a credit limit increase does to your score",
+    "pillar": "credit",
+    "status": "pending"
+  },
+  {
+    "keyword": "how to get the best exchange rate when sending money abroad",
+    "pillar": "travel-finance",
+    "status": "pending"
+  },
+  {
+    "keyword": "how to pay for things abroad: cash, cards and mobile wallets by region",
+    "pillar": "travel-finance",
+    "status": "pending"
+  },
+  {
+    "keyword": "best apps for tracking multiple currencies and exchange rates",
+    "pillar": "app-comparisons",
+    "status": "pending"
+  },
+  {
+    "keyword": "best bill-tracking and subscription-cancelling apps compared",
+    "pillar": "app-comparisons",
+    "status": "pending"
+  },
+  {
+    "keyword": "how to set up a bill-pay calendar so nothing is ever late",
+    "pillar": "saving",
+    "status": "pending"
+  },
+  {
+    "keyword": "retirement accounts explained: 401(k), IRA and Roth compared",
+    "pillar": "investing-basics",
+    "status": "pending"
+  },
+  {
+    "keyword": "how to handle a tax refund or bonus: a simple plan for the money",
+    "pillar": "budgeting",
+    "status": "pending"
+  },
+  {
+    "keyword": "how to start investing with $100: what to do first",
+    "pillar": "investing-basics",
+    "status": "pending"
+  },
+  {
+    "keyword": "how mortgages work: fixed vs adjustable rates and what they mean for your payment",
+    "pillar": "credit",
+    "status": "pending"
+  },
+  {
+    "keyword": "what to do with leftover foreign currency after a trip",
+    "pillar": "travel-finance",
+    "status": "pending"
+  },
+  {
+    "keyword": "student loans explained: federal vs private and how repayment works",
+    "pillar": "credit",
+    "status": "pending"
   }
 ]
