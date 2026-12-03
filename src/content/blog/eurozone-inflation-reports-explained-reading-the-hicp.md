@@ -1,8 +1,8 @@
 ---
 title: "Eurozone Inflation Reports Explained: Reading the HICP"
-description: "Euro-area inflation rose to 4.0% in October, a three-year high, and the headline hides a 20.8% energy jump and a calmer core of 2.5%. Here's how to read a HICP release and what it means for your own budget."
+description: "Euro-area inflation eased to 3.7% in November after 4.0% in October, and the headline still hides an 18.1% energy rise and a calmer core of 2.4%. Here's how to read a HICP release and what it means for your own budget."
 pubDate: 2026-09-29
-updatedDate: 2026-11-13
+updatedDate: 2026-12-04
 targetKeyword: "Eurozone inflation reports explained: reading the HICP"
 pillar: "news-trends"
 draft: false
@@ -16,6 +16,10 @@ tableRows:
 ---
 
 Euro-area inflation was 3.8% in September 2026, up from 3.2% in August and 2.2% a year earlier, and Eurostat's early estimate for October, published on November 4, put it at 4.0%, the highest in more than three years. That single number is what most headlines carry, and it's the least useful part of the release. The same report shows energy prices up 18.9% while services inflation, the biggest part of the basket, was 3.2%, and those two facts point in very different directions for a household budget. Here's how to read a Eurostat inflation release properly, and what to do with it.
+
+## Update, December 4: the November flash estimate
+
+Eurostat's flash estimate, published December 1 and reported by FXStreet, Investing Live and others, put euro-area inflation at **3.7%** in November, down from 4.0% in October and slightly below the 3.9% that analysts expected (Investing Live). In the version of the table I could read (FourWeekMBA's summary of the release), energy rose **18.1%** (21.0% in October), core inflation, which leaves out energy, food, alcohol and tobacco, was **2.4%** (2.6%), services were **3.1%** (3.3%), and food, alcohol and tobacco were **1.7%** (1.5%). That summary shows October's core at 2.6% and energy at 21.0%, which differ slightly from the 2.5% and 20.8% in the update below, so those October figures were probably revised in the final release; I could not read Eurostat's own page to confirm. The pattern is the same: the headline is falling because energy is slowing, while core is easing slowly. The full November figures are due on December 17. Everything further down, including the table and worked example, still uses September's figures.
 
 ## Update, November 13: the October flash estimate
 
@@ -103,4 +107,4 @@ Two caveats on the example. The 18.9% is an average across electricity, gas, and
 
 Open Eurostat's latest inflation release (it's free and the summary table is on the first screen) and do two things: find your country's row, and find the energy row. Then take last month's actual spending, split it into the four groups above, and multiply each by its annual rate the way the worked example does. It takes about ten minutes and gives you a personal inflation figure that's specific enough to act on. The October flash estimate came out on 4 November (4.0%), and the full October figures are due on 18 November. The November flash estimate follows at the start of December. If you also earn or spend across currencies, [multi-currency budgeting for remote workers](/blog/multi-currency-budgeting-for-remote-workers/) covers the budgeting side of that.
 
-*First published 29 September 2026 and updated 13 November 2026. The table and worked example reflect Eurostat's euro indicators release of 16 October 2026 (September 2026 data, euro area of 21 members). The October flash figures come from GMK Center's report (5 November 2026) of the Eurostat estimate, not from Eurostat's own page, which I could not read. The November flash timing is general, not a confirmed date. Figures will change with each monthly release. Check Eurostat's inflation page for the current figures rather than relying on the numbers above indefinitely.*
+*First published 29 September 2026 and updated 4 December 2026 (new November flash section from secondary reports; the rest as of 13 November 2026). The table and worked example reflect Eurostat's euro indicators release of 16 October 2026 (September 2026 data, euro area of 21 members). The October flash figures come from GMK Center's report (5 November 2026) of the Eurostat estimate, not from Eurostat's own page, which I could not read. The November flash timing is general, not a confirmed date. Figures will change with each monthly release. Check Eurostat's inflation page for the current figures rather than relying on the numbers above indefinitely.*

@@ -12,6 +12,54 @@ pin image from public/pins/ attached), then reply to your own post with
 just the link. The pin images already have the site domain printed on
 them, so the image itself carries attribution even before the reply.
 
+## robo-advisors-explained-what-they-do-what-they-cost-and-who-they-suit
+
+**Post (attach the matching pin image from public/pins/):**
+```
+Robo-Advisors Explained: What They Do, Cost and Suit — A robo-advisor builds and manages an investment portfolio from an online questionnaire. Here is what the SEC says about how they work, the benefits and risks, the questions to ask, and how fees add up over time.
+```
+
+**First reply (post right after, replying to your own post — no image needed):**
+```
+https://moneymattersdaily.money/blog/robo-advisors-explained-what-they-do-what-they-cost-and-who-they-suit/
+```
+
+## what-to-do-when-your-card-is-lost-frozen-or-blocked-abroad
+
+**Post (attach the matching pin image from public/pins/):**
+```
+Lost, frozen or blocked card abroad? Lock it first, then call your bank. What to do in order, what US debit card rules say about who pays, what Visa's emergency replacement covers, and how to prepare before you go.
+```
+
+**First reply (post right after, replying to your own post — no image needed):**
+```
+https://moneymattersdaily.money/blog/what-to-do-when-your-card-is-lost-frozen-or-blocked-abroad/
+```
+
+## savings-buckets-how-to-split-your-money-across-short-and-long-term-goals
+
+**Post (attach the matching pin image from public/pins/):**
+```
+Savings Buckets: How to Split Your Money Across Goals — Savings buckets give each goal its own named pot of money, so a trip fund doesn't quietly become your emergency fund. Here is how to set them up, how much to put in each, and a worked example.
+```
+
+**First reply (post right after, replying to your own post — no image needed):**
+```
+https://moneymattersdaily.money/blog/savings-buckets-how-to-split-your-money-across-short-and-long-term-goals/
+```
+
+## credit-card-balance-transfers-explained-when-they-save-money-and-when-they-dont
+
+**Post (attach the matching pin image from public/pins/):**
+```
+Credit Card Balance Transfers Explained: When They Save Money — A balance transfer moves card debt to a new card, often with a 0% introductory rate and a 3% to 5% fee. Here is how it works, a worked example, and the situations where it costs more than it saves.
+```
+
+**First reply (post right after, replying to your own post — no image needed):**
+```
+https://moneymattersdaily.money/blog/credit-card-balance-transfers-explained-when-they-save-money-and-when-they-dont/
+```
+
 ## how-bank-failures-affect-your-deposits-what-deposit-insurance-covers
 
 **Post (attach the matching pin image from public/pins/):**

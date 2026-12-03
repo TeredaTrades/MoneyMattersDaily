@@ -1,7 +1,8 @@
 ---
 title: "The Dangote Refinery IPO Explained: How a Mega IPO Works"
-description: "Africa's biggest share sale has closed, orders reportedly hit about three times the target, and shares are not trading yet. Here is what is confirmed, what is not, and how an IPO works for ordinary investors."
+description: "Africa's biggest share sale has closed and Dangote Refinery began trading on the Nigerian Exchange on December 1. Here is what happened, what is still reported unofficially, and how an IPO works for ordinary investors."
 pubDate: 2026-11-03
+updatedDate: 2026-12-04
 targetKeyword: "the Dangote refinery IPO explained: what happened and how a mega IPO works for ordinary investors"
 pillar: "investing-basics"
 draft: false
@@ -13,7 +14,19 @@ tableRows: [{"label": "Offer", "value": "$1.6B"}, {"label": "Price", "value": "5
 
 Nigeria's Dangote Petroleum Refinery has just closed what is billed as Africa's biggest share sale. The offer ran from September 14 to October 27, 2026, applications came from about 120 countries, and the company called it "The People's IPO" because shares could be bought for as little as about $4.
 
-The shares are not trading yet, and several of the headline numbers still come from unnamed sources rather than the company. This post covers what has been reported as of November 3, 2026, what is still unknown, and, since most readers will never buy into an IPO this size, how an IPO works for ordinary investors in general. It is not a recommendation to buy or avoid anything, and it makes no prediction about the share price.
+This post was written on November 3, 2026, before the shares began trading (see the December 4 update above). The original text covers what had been reported at that point, what is still unknown, and, since most readers will never buy into an IPO this size, how an IPO works for ordinary investors in general. It is not a recommendation to buy or avoid anything, and it makes no prediction about the share price.
+
+## Update, December 4: the shares are now trading
+
+The rest of this post was written on November 3, before allotment and listing. Here is what has happened since, from Nairametrics (November 30), ThisDay (December 1), Sahara Reporters (December 1) and ngnmarket (December 1). I could not open the Nigerian SEC or NGX notices themselves.
+
+- **Allotment.** The company exercised the 30% extra-share option, so about 5.33 billion shares were allotted instead of 4.1 billion. At 525 naira that is roughly 2.8 trillion naira (about $2.05 billion, per ThisDay). Nairametrics says applications covered 11.15 billion shares, or about 272% oversubscription, and that none were rejected. Counts of investors differ slightly by outlet, from about 3.6 million to 3.7 million.
+- **Who got what.** Anyone who applied for up to 10 million shares received their full request. Larger applicants were scaled back, from about 91% for mid-sized orders to an average of 7.41% for the biggest ones, who each asked for more than 500 million shares (Nairametrics, ThisDay). So the scaling-back example further down, with an invented 40% allocation, did not match what happened to small retail orders.
+- **Listing.** Shares began trading on the NGX main board on Tuesday, December 1, under the ticker DANGREF, with 125.46 billion shares in issue. At 525 naira that is about 65.9 trillion naira in market value.
+- **Day one.** ngnmarket reported that the stock opened at 650 naira, 23.8% above the IPO price, touched about 682.5 naira (roughly 30% above), then eased toward 625 naira. A headline from the same site put the close at 629 naira, about 19.8% above the IPO price. The exchange had lifted its usual 10% daily limit for the debut, and the normal band applies from the next day.
+- **Dividend.** Sahara Reporters reported that Aliko Dangote announced an interim dividend of about 2.05 trillion naira, around 16 naira a share, payable in US dollars, with a January 15, 2027 closing date, and said he expects the annual meeting to approve at least 5 trillion naira. I found this in one outlet only, so treat it as reported, not confirmed.
+
+A first-day gain says what buyers paid that day. It does not say what the shares will be worth next month, and a 10% daily band can work in both directions. If you bought, check your broker's statement for the number of shares credited and any refund. If you did not, nothing here is a reason to buy at today's price.
 
 ## What was offered
 
@@ -38,7 +51,9 @@ The offer opened on the NGX on September 14. The Nigerian SEC approved a two-wee
 
 None of these figures has been published by the company or the regulator yet. Nairametrics, citing Bloomberg's sources, described about $1.5 to $1.6 billion in fully funded commitments from domestic and retail investors, which is a different measure from total orders. Until official numbers come out, treat all of them as indications.
 
-## What happens next, and where sources disagree
+## What was expected next (as of November 3)
+
+These steps have now mostly happened; see the December 4 update above for the actual allotment and listing.
 
 After an IPO closes, nothing trades right away. The usual sequence for this offer, as described in the prospectus and press reports:
 
@@ -100,4 +115,4 @@ Rules on investing abroad, tax and reporting differ by country, so check your ow
 
 If you want to read more on how oil and other raw materials fit into a portfolio, see [how to invest in commodities](/blog/how-to-invest-in-commodities-the-main-ways-to-get-exposure-and-the-risks/).
 
-*Last updated November 3, 2026. Figures are as reported by Reuters (via CNBC Africa and Hydrocarbon Processing, October 28), Nairametrics (October 27), Le360 (October 29), the Rio Times (November 1), and the Daba and Cowrywise investor guides (September to October 2026). Several figures, including total orders, the greenshoe and the timetable, come from unnamed sources or unofficial counts and may change; the company's prospectus, the Nigerian SEC and NGX notices are the authoritative sources, and I could not open them while writing this. Amounts in dollars are approximate conversions as reported. The worked example is illustrative. This is general information, not personalized investment advice, and it does not predict the share price.*
+*Updated December 4, 2026 (new section at the top from Nairametrics, ThisDay, Sahara Reporters and ngnmarket). The remaining text was last checked November 3, 2026. Figures are as reported by Reuters (via CNBC Africa and Hydrocarbon Processing, October 28), Nairametrics (October 27), Le360 (October 29), the Rio Times (November 1), and the Daba and Cowrywise investor guides (September to October 2026). Several figures, including total orders, the greenshoe and the timetable, come from unnamed sources or unofficial counts and may change; the company's prospectus, the Nigerian SEC and NGX notices are the authoritative sources, and I could not open them while writing this. Amounts in dollars are approximate conversions as reported. The worked example is illustrative. This is general information, not personalized investment advice, and it does not predict the share price.*

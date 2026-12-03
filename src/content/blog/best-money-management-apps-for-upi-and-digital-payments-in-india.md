@@ -2,7 +2,7 @@
 title: "Best Money Management Apps for UPI and Digital Payments in India (2026)"
 description: "PhonePe, Google Pay, and Paytm move your money; Money View, Axio, ET Money, and Jupiter help you understand it. Here's how to pick one of each, what UPI actually costs you, and what the merchant fee (now postponed) changes and doesn't."
 pubDate: 2026-09-30
-updatedDate: 2026-11-16
+updatedDate: 2026-12-04
 targetKeyword: "best money management apps for UPI and digital payments in India"
 pillar: "app-comparisons"
 draft: false
@@ -48,6 +48,10 @@ This is where you actually see what you spend. The main options fall into two st
 **Neobank apps, like Jupiter.** Jupiter builds spend categories into the app from activity on its own account. The tracking is polished, but it's most useful once a meaningful share of your spending runs through that account, so it's a choice about where you bank, not just which app you install.
 
 **Manual or budget-first apps.** If you'd rather set monthly limits yourself than review auto-categorised history, a manual tracker with envelopes or category budgets works, at the cost of typing. The general comparison of how those work is in [Best Budgeting Apps Compared](/blog/best-budgeting-apps-compared/); note that many US-first budgeting apps can't read Indian UPI activity automatically.
+
+## Update, December 4: market share and the merchant fee
+
+Inc42, citing Business Standard, reported on December 1 that PhonePe and Google Pay together handled about 77% of UPI transaction volume in October 2026, down from more than 85% in October 2024, so the shares quoted above for August have moved. The same report says NPCI is considering another extension of the December 31, 2026 deadline for its 30% cap on any single third-party app's share, with no decision announced and any extension reportedly unlikely to be as long as the earlier two-year ones. It also says the merchant fee, deferred on October 13 to "after Diwali," still has no new start date. Nothing changes for you as a user: UPI payments between people and to most small merchants remain free. I could not reach NPCI's own notices, so treat these as press reports.
 
 ## What UPI actually costs you, and the merchant fee that was postponed
 
