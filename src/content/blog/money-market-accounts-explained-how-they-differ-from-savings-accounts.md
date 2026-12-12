@@ -100,4 +100,6 @@ For how interest builds over longer periods, see [compound interest explained si
 4. **Decide if you need checks or a debit card.** If not, you may not need an MMA.
 5. **Set up a recurring transfer** into it, so it actually fills. See [best ways to automate your savings](/blog/best-ways-to-automate-your-savings/).
 
+For what deposit insurance covers if a bank fails, see [how bank failures affect your deposits](/blog/how-bank-failures-affect-your-deposits-what-deposit-insurance-covers/).
+
 *Last updated October 2026. Based on the FDIC's deposit insurance page, the Federal Reserve's April 2020 Regulation D announcement, a law-firm summary of that rule (Morrison Foerster, 2020), Investor.gov's money market fund bulletin (November 2024), and Bankrate's money market account comparisons and rate tables (mid-2026; the page's own dates were inconsistent, so the rates are rounded and illustrative). This is US-focused general education, not financial advice. Rates, fees and rules change, so confirm current terms with your bank.*

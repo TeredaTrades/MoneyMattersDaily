@@ -56,3 +56,5 @@ Empower bundles a debt payoff tool into its broader free dashboard, alongside ne
 Start with what's actually broken: **no plan, no budget, or a spending leak.** If you know your numbers and just need a schedule, Undebt.it costs nothing. If debt keeps coming back because you don't know where money goes, YNAB fixes the upstream problem, not just the symptom. If you want a mobile app built around one countdown, Debt Payoff Planner does that and nothing else. If you suspect subscriptions are the leak, start with Rocket Money and pair it with a tracker after. And if you'd rather see debt alongside your whole financial picture for free, Empower does that without a subscription.
 
 One thing to watch across all of them: none of these apps pay down debt for you. Automatic payments, reminders, and payoff dates are motivation tools — the actual progress still comes from the payments you make, on time, every month.
+
+If you are weighing a lower rate on an existing balance, see [balance transfers explained](/blog/credit-card-balance-transfers-explained-when-they-save-money-and-when-they-dont/) for the fee and the timing trap.

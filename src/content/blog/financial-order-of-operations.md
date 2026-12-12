@@ -50,4 +50,6 @@ Say there's $500 a month available after fixed expenses, no debt paid off yet, a
 
 Figure out which step actually applies right now — a starter buffer, an unclaimed employer match, a high-interest balance, or a thin emergency fund — and put next month's leftover money there specifically, rather than splitting it evenly across everything. The order exists because putting money in the wrong place first is a quiet, ongoing cost, even when the amount going in is exactly the same either way.
 
+To divide your savings by goal, see [savings buckets: how to split your money across short and long-term goals](/blog/savings-buckets-how-to-split-your-money-across-short-and-long-term-goals/).
+
 *Last updated September 2026. This describes a general order of priorities, not personalized financial or tax advice — specific numbers (match percentages, interest rates, contribution limits) vary by employer, country, and individual situation, so confirm the details that apply directly before acting on them.*

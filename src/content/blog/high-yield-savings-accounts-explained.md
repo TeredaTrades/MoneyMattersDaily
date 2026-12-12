@@ -66,4 +66,6 @@ Wondering how a money market account compares? See [money market accounts explai
 
 Why bank savings rates move when the Fed acts: see [what the Fed does and how it affects your money](/blog/what-the-federal-reserve-does-and-how-rate-decisions-affect-your-money/).
 
+For what deposit insurance covers if a bank fails, see [how bank failures affect your deposits](/blog/how-bank-failures-affect-your-deposits-what-deposit-insurance-covers/).
+
 *Last updated August 2026. Rates referenced here are illustrative of the general environment at time of writing, not a specific recommendation — high-yield savings rates move with the Federal Reserve's target rate and change between when this was written and when you read it. Check current rates directly with the bank or credit union before opening an account.*

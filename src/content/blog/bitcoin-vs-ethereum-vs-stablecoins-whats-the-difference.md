@@ -102,4 +102,6 @@ That is the wrong question, because they carry different risks. A stablecoin has
 4. **Use unique passwords and two-factor authentication,** and never share a recovery phrase.
 5. **Keep records** for tax purposes.
 
+For investing a fixed amount on a schedule and what the evidence says about it, see [dollar-cost averaging explained](/blog/dollar-cost-averaging-explained-does-investing-a-fixed-amount-regularly-work/).
+
 *Last updated November 9, 2026. Based on SoFi's Bitcoin vs. Ethereum comparison (January 16, 2026), Kiplinger's stablecoin guide (last updated June 18, 2025) and The Block's GENIUS Act explainer (published June 26, 2026, updated August 4, 2026). Laws, products and risks change and differ by country, nothing here predicts any price, and crypto can lose most or all of its value. The points on how people use each coin, and on stablecoins in countries with currency swings, are general background rather than taken from a single page. I did not fetch the text of the GENIUS Act or the SEC's, CFTC's or a central bank's own pages for this post. The worked example uses invented figures. This is general education, not financial, legal or tax advice.*

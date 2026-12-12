@@ -12,6 +12,66 @@ pin image from public/pins/ attached), then reply to your own post with
 just the link. The pin images already have the site domain printed on
 them, so the image itself carries attribution even before the reply.
 
+## how-to-get-the-best-exchange-rate-when-sending-money-abroad
+
+**Post (attach the matching pin image from public/pins/):**
+```
+Compare the amount that arrives, not just the fee. How exchange-rate margins work, what US rules give you (30-minute cancel, 180 days to report errors), and a worked example.
+```
+
+**First reply (post right after, replying to your own post — no image needed):**
+```
+https://moneymattersdaily.money/blog/how-to-get-the-best-exchange-rate-when-sending-money-abroad/
+```
+
+## how-to-rebalance-your-portfolio-when-and-how-often
+
+**Post (attach the matching pin image from public/pins/):**
+```
+Markets push a portfolio off its target mix. What the SEC site and Vanguard say about when and how often to rebalance, ways to do it without selling much, and a worked example.
+```
+
+**First reply (post right after, replying to your own post — no image needed):**
+```
+https://moneymattersdaily.money/blog/how-to-rebalance-your-portfolio-when-and-how-often/
+```
+
+## should-you-pay-off-debt-or-invest-a-simple-way-to-decide
+
+**Post (attach the matching pin image from public/pins/):**
+```
+Paying off a debt is a guaranteed return equal to its rate. The usual order of priorities, a rule of thumb with its assumptions, and a worked example with invented numbers.
+```
+
+**First reply (post right after, replying to your own post — no image needed):**
+```
+https://moneymattersdaily.money/blog/should-you-pay-off-debt-or-invest-a-simple-way-to-decide/
+```
+
+## how-to-do-a-monthly-money-review-in-30-minutes
+
+**Post (attach the matching pin image from public/pins/):**
+```
+A 30-minute monthly money review: check balances, compare plan to actual, look 30 days ahead, change one thing. Includes a worked example with invented numbers.
+```
+
+**First reply (post right after, replying to your own post — no image needed):**
+```
+https://moneymattersdaily.money/blog/how-to-do-a-monthly-money-review-in-30-minutes/
+```
+
+## fed-raises-rates-to-4-percent-4-25-what-it-means-for-your-credit-card-mortgage-and-savings
+
+**Post (attach the matching pin image from public/pins/):**
+```
+The Fed raised rates to 4.00%-4.25% on Dec 9 (12-0 vote) and projects two more rises in 2027. Inflation came in at 3.7% the next day. What it does to your credit card, savings and mortgage, with a worked example.
+```
+
+**First reply (post right after, replying to your own post — no image needed):**
+```
+https://moneymattersdaily.money/blog/fed-raises-rates-to-4-percent-4-25-what-it-means-for-your-credit-card-mortgage-and-savings/
+```
+
 ## robo-advisors-explained-what-they-do-what-they-cost-and-who-they-suit
 
 **Post (attach the matching pin image from public/pins/):**

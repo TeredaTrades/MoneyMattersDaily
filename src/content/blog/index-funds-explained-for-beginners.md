@@ -39,3 +39,5 @@ This isn't a guarantee. The market can and does drop 20%, 30%, occasionally more
 Curious about crypto instead? It's a very different kind of asset, with no insurance and a long list of scams; see [what is cryptocurrency: how it works and the risks](/blog/what-is-cryptocurrency-how-it-works-and-the-risks/) before putting any money near it.
 
 Once you've decided on an index fund, you'll find it sold as both a mutual fund and an ETF. The differences are in how they're bought, priced, and taxed; see [ETFs vs. mutual funds: what's the difference](/blog/etfs-vs-mutual-funds-whats-the-difference-and-which-fits-you/).
+
+If you would rather have software manage the mix for you, see [robo-advisors explained](/blog/robo-advisors-explained-what-they-do-what-they-cost-and-who-they-suit/) for what they do and what they cost.

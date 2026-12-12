@@ -2,6 +2,7 @@
 title: "What Fed Rate Decisions Actually Mean for Your Wallet"
 description: "Every Fed announcement gets headlines, but few explain what it changes for your mortgage, savings, and credit cards. Here's the plain-language version."
 pubDate: 2026-08-19
+updatedDate: 2026-12-12
 targetKeyword: "what does a fed rate change mean for me"
 pillar: "news-trends"
 draft: false
@@ -31,5 +32,7 @@ The Fed sets a target range for the rate banks charge each other overnight. That
 - If you're mortgage shopping, track the trend over months, not the reaction to any single Fed meeting.
 
 Rate decisions are one of the few financial news events that map onto real numbers in your own accounts — worth understanding the mechanism once, rather than re-parsing the headlines every time. If you're dealing with the euro-area version of this instead, [how European Central Bank rate decisions affect your money](/blog/how-european-central-bank-rate-decisions-affect-your-money/) covers the same idea with the ECB's three-rate system and Euribor-linked mortgages.
+
+For the latest decision, the December 9, 2026 rise to 4.00% to 4.25%, see [Fed raises rates to 4%-4.25%: what it means for your money](/blog/fed-raises-rates-to-4-percent-4-25-what-it-means-for-your-credit-card-mortgage-and-savings/).
 
 Want the bigger picture of who the Fed is, what it's trying to do, and the September 2026 rate decision? See [what the Fed does and how it affects your money](/blog/what-the-federal-reserve-does-and-how-rate-decisions-affect-your-money/).

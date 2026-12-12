@@ -87,4 +87,6 @@ Doubling the payment cuts the time from over four years to under two, and cuts t
 
 If you are new to credit, [how to build credit from scratch](/blog/how-to-build-credit-from-scratch/) covers the basics. If you are comparing a card with a debit or prepaid card, see [prepaid vs debit vs credit cards](/blog/prepaid-vs-debit-vs-credit-cards-key-differences-and-when-to-use-each/).
 
+If you are weighing a lower rate on an existing balance, see [balance transfers explained](/blog/credit-card-balance-transfers-explained-when-they-save-money-and-when-they-dont/) for the fee and the timing trap.
+
 *Last updated November 2026. Based on the CFPB's pages "What is interest?" and "Key terms" (credit card answers; the key-terms page was last modified December 2022) and the Federal Reserve's G.19 release of 6 November 2026 (third-quarter average rates). Rules, grace periods and fees vary by issuer, card and country, and this post does not cover non-US rules. The worked examples use invented balances and the average rate above, are computed with daily compounding (scenario 2 uses APR ÷ 12 per month), and are not offers or predictions. This is general information, not personalized financial advice.*

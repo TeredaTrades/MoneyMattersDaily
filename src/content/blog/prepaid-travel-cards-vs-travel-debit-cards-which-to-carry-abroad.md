@@ -97,4 +97,6 @@ Some app-based accounts and card products also hold several currencies, and some
 4. **Pick a primary card and a backup,** ideally from different accounts.
 5. **Tell your bank you are traveling** if it asks, and keep its contact number offline.
 
+If a card is lost, stolen or blocked on a trip, see [what to do when your card is lost, frozen or blocked abroad](/blog/what-to-do-when-your-card-is-lost-frozen-or-blocked-abroad/).
+
 *Last updated November 2026. Based on CHOICE's "The most popular travel money cards compared" (September 2025, an Australian consumer group; I read the first part of a long page) and Wise's travel card guide (January 29, 2026, a provider's own blog that promotes its card). Both are Australian, so fees and protections will differ elsewhere. No real card names, fees or protection terms are quoted, because I could not verify them. The worked example uses invented fees. This is general information, not personalized financial advice.*

@@ -67,4 +67,6 @@ Know the costs that are coming, not just the ones that aren't? Pair this with [h
 
 Preparing for outages, storms or disrupted shops? [How to build a 3-day emergency kit on a budget](/blog/how-to-build-a-3-day-emergency-kit-on-a-budget/) shows how to add supplies slowly without draining your cushion.
 
+To divide your savings by goal, see [savings buckets: how to split your money across short and long-term goals](/blog/savings-buckets-how-to-split-your-money-across-short-and-long-term-goals/).
+
 *Last updated August 2026. High-yield savings rates move with the broader interest rate environment — check current rates before assuming a specific number.*

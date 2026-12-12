@@ -532,7 +532,7 @@
   {
     "keyword": "how to do a monthly money review in 30 minutes",
     "pillar": "budgeting",
-    "status": "pending"
+    "status": "published"
   },
   {
     "keyword": "robo-advisors explained: what they do, what they cost, and who they suit",
@@ -647,7 +647,7 @@
   {
     "keyword": "what happens to your money when the Fed raises interest rates: savings, loans and mortgages",
     "pillar": "news-trends",
-    "status": "pending"
+    "status": "published"
   },
   {
     "keyword": "how to protect yourself from crypto scams during a market crash",
@@ -662,7 +662,7 @@
   {
     "keyword": "how to rebalance your portfolio: when and how often",
     "pillar": "investing-basics",
-    "status": "pending"
+    "status": "published"
   },
   {
     "keyword": "how to build a simple three-fund portfolio",
@@ -697,7 +697,7 @@
   {
     "keyword": "how to choose between paying off debt and investing",
     "pillar": "saving",
-    "status": "pending"
+    "status": "published"
   },
   {
     "keyword": "how credit card rewards work and when they are worth it",
@@ -712,7 +712,7 @@
   {
     "keyword": "how to get the best exchange rate when sending money abroad",
     "pillar": "travel-finance",
-    "status": "pending"
+    "status": "published"
   },
   {
     "keyword": "how to pay for things abroad: cash, cards and mobile wallets by region",
@@ -763,5 +763,10 @@
     "keyword": "student loans explained: federal vs private and how repayment works",
     "pillar": "credit",
     "status": "pending"
+  },
+  {
+    "keyword": "fed raises rates to 4 percent 4.25 what it means for your credit card mortgage and savings",
+    "pillar": "news-trends",
+    "status": "published"
   }
 ]

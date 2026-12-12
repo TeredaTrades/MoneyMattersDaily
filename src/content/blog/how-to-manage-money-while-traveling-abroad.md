@@ -73,4 +73,6 @@ Using your phone to pay abroad? See [digital wallets compared: Apple Pay vs Goog
 
 Need cash on the road? See [how to use ATMs abroad without overpaying in fees](/blog/how-to-use-atms-abroad-without-overpaying-in-fees/) for the three charges to watch and how to decline the conversion offer.
 
+If a card is lost, stolen or blocked on a trip, see [what to do when your card is lost, frozen or blocked abroad](/blog/what-to-do-when-your-card-is-lost-frozen-or-blocked-abroad/).
+
 *Last updated September 2026.*

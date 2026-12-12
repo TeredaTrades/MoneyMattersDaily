@@ -90,4 +90,6 @@ Investor.gov suggests checking:
 4. **Compare with simple alternatives** such as a broad [index fund](/blog/index-funds-explained-for-beginners/) or an [ETF](/blog/etfs-vs-mutual-funds-whats-the-difference-and-which-fits-you/), which you would rebalance yourself.
 5. **Review once a year,** and keep adding to it. See [compound interest explained simply](/blog/compound-interest-explained-simply/) and [how to start investing with little money](/blog/how-to-start-investing-with-little-money/).
 
+If you would rather have software manage the mix for you, see [robo-advisors explained](/blog/robo-advisors-explained-what-they-do-what-they-cost-and-who-they-suit/) for what they do and what they cost.
+
 *Last updated November 2026. Based on the US SEC's Investor.gov investor bulletin on target date funds (March 25, 2025; it covers mutual-fund and ETF versions, not collective investment trusts) and FINRA's "Save the Date: Target-Date Funds Explained" (April 21, 2022, so details may have changed). Both are US sources: fund rules, fees and tax treatment differ by country and plan. The worked example uses an assumed 6% gross return and made-up fees purely for illustration; it is not a forecast. This is general information, not personalized investment advice.*
